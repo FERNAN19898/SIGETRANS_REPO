@@ -1,0 +1,110 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="85CE6279-C3BE-621A-274C-FB42B7DA28AD" name="Chofer">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:29:07 UTC</createdTime>
+<generatorID>14FCD7B9-0643-D484-566D-C54271682C12</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="numero_documento" id="D30A03A3-F878-42B4-23D9-DE83EA2A72D1">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:29:07 UTC</createdTime>
+<generatorID>DDCC560B-5B69-5FDC-FE5A-C9836FF6BC6C</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12</dataTypeSize>
+<ownDataTypeParameters>12,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tipo_documento_id" id="B02EF688-E6FA-555A-3EC9-1CBDECF5482F">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:29:07 UTC</createdTime>
+<generatorID>2CB31344-306C-82D8-7C61-C261A52EDA94</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="AC8A956D-9FF4-D5F7-9108-C61DAC945D10" referredColumn="8A596E29-3548-3E59-AD60-488F2BA1446A"/>
+</associations>
+</Column>
+<Column name="nombre_completo" id="2305864F-AAED-7FD8-A08E-E947FDBF2B8F">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:29:07 UTC</createdTime>
+<generatorID>C69C1B52-4E41-3323-8DFF-A5B27DE24363</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="numero_licencia" id="93E4C573-953A-3129-BEE7-1D98BFCA948D">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:29:07 UTC</createdTime>
+<generatorID>B3931C5A-DF3C-2787-2E44-B8EA6C062DC7</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12</dataTypeSize>
+<ownDataTypeParameters>12,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_vencimiento_licencia" id="DEAD06E5-EE5B-EB17-B9DF-EFE290DC4358">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:29:07 UTC</createdTime>
+<generatorID>84BD1B02-7AA1-D41C-6DA0-9562B11DE8FF</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="papeletas_pendientes" id="0441A057-12A8-0F30-8D1B-61E5280EBF89">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:29:07 UTC</createdTime>
+<generatorID>C8C3C921-BD0C-5167-45BC-D50F9CB28A9E</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="6881BBAC-BA7A-A28F-4166-81F2D9C05C45" name="Chofer_PK">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:29:07 UTC</createdTime>
+<generatorID>675689CF-20F5-7A81-AC64-844D5574F249</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D30A03A3-F878-42B4-23D9-DE83EA2A72D1"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="FE27DD85-0C40-526E-54B9-865290AAEAC2" name="Chofer_TipoDocumento_FK">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:29:07 UTC</createdTime>
+<generatorID>016C5F34-166B-EBDE-F257-93F15BD1210D</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B02EF688-E6FA-555A-3EC9-1CBDECF5482F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

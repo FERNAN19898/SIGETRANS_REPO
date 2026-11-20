@@ -1,0 +1,113 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="FEB79900-8B05-A888-270C-EEA18343D0F3" name="Pasajero">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:29:07 UTC</createdTime>
+<generatorID>93E19FC1-A67B-F79D-4E65-F9F9CE017F00</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="numero_documento" id="BBF09D83-BC7A-374D-49F9-B03CE318C3DC">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:29:07 UTC</createdTime>
+<generatorID>C024215B-F01B-BB53-0138-B17C172ACBEE</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tipo_documento_id" id="A93A7B4A-1F71-1A8A-F56F-B8B3C73213FC">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:29:07 UTC</createdTime>
+<generatorID>EB08A12F-4465-42F0-408B-980144571874</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="0125D34D-B45C-1FAA-7F0A-9402D1CA4C40" referredColumn="8A596E29-3548-3E59-AD60-488F2BA1446A"/>
+</associations>
+</Column>
+<Column name="nombre_completo" id="CACAE14E-80BD-3B9D-C9DE-53931DE775ED">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:29:07 UTC</createdTime>
+<generatorID>DB189D6B-ECF2-6D07-149F-341199A146B9</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="telefono" id="D12C6BB5-081F-D09B-887E-2FFF9B25729C">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:29:07 UTC</createdTime>
+<generatorID>93DA21D5-3F8F-BE8B-00D7-99B91B788D1C</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>18 CHAR</dataTypeSize>
+<ownDataTypeParameters>18 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="correo" id="FA86ABAA-353D-4C37-A3BF-6AC9B5F0CE3D">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:29:07 UTC</createdTime>
+<generatorID>FFD3B34D-489C-3045-9F2D-ABC2655F093A</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_registro" id="2A14F45D-6BA9-98A5-A81C-AE98F38CF844">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:29:07 UTC</createdTime>
+<generatorID>A94AD354-6679-C69B-7F8F-E263BB09EE96</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="4C4F52F5-1327-D0EB-C0D2-5CE68F817D2C" name="Pasajero_PK">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:29:07 UTC</createdTime>
+<generatorID>C944F192-ACC2-34B1-BD90-5ADE7EC40E9E</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BBF09D83-BC7A-374D-49F9-B03CE318C3DC"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="4896D4E5-50CD-5F57-E71B-FDC5F11E68C0" name="Pasajero_TipoDocumento_FK">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:29:07 UTC</createdTime>
+<generatorID>E0D51C47-32E3-DF6B-16EE-7E1F48E85B1C</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A93A7B4A-1F71-1A8A-F56F-B8B3C73213FC"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

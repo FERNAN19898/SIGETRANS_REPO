@@ -1,0 +1,114 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="93E19FC1-A67B-F79D-4E65-F9F9CE017F00" name="Pasajero">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 16:02:40 UTC</createdTime>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<engineerTo>
+<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="numero_documento" id="C024215B-F01B-BB53-0138-B17C172ACBEE">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 16:09:17 UTC</createdTime>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<engineerTo>
+<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tipo_documento_id" id="EB08A12F-4465-42F0-408B-980144571874">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 16:23:18 UTC</createdTime>
+<generatorID>E0D51C47-32E3-DF6B-16EE-7E1F48E85B1C</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<engineerTo>
+<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
+</engineerTo>
+<referedAttribute>6E65415E-1066-367F-8025-4CDDD1BB642D</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre_completo" id="DB189D6B-ECF2-6D07-149F-341199A146B9">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 18:42:56 UTC</createdTime>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<engineerTo>
+<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="telefono" id="93DA21D5-3F8F-BE8B-00D7-99B91B788D1C">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 18:43:11 UTC</createdTime>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<engineerTo>
+<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>18 CHAR</dataTypeSize>
+<ownDataTypeParameters>18 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="correo" id="FFD3B34D-489C-3045-9F2D-ABC2655F093A">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 18:44:54 UTC</createdTime>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<engineerTo>
+<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha_registro" id="A94AD354-6679-C69B-7F8F-E263BB09EE96">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 18:43:34 UTC</createdTime>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<engineerTo>
+<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="C944F192-ACC2-34B1-BD90-5ADE7EC40E9E" name="Pasajero PK">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 16:09:34 UTC</createdTime>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>C024215B-F01B-BB53-0138-B17C172ACBEE</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

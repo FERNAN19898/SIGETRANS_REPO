@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relacion Bus Viaje" directorySegmentName="seg_0" id="F82AA5DC-C2C7-FEC5-4F22-FEF0A6B3FD5A">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 18:59:34 UTC</createdTime>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<engineerTo>
+<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
+</engineerTo>
+<sourcePk>B5A368B6-A563-EA55-56A8-ED0246F41A1F</sourcePk>
+<targetPk>872454F9-DAF3-BD0F-36BA-79B4C5F12B78</targetPk>
+<identifying>false</identifying>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>*</sourceCardinality>
+<sourceEntity>70967763-CF00-6DCF-D48C-2F02FB89B888</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>A2E3F90C-7B2C-AFFB-A1FF-BDFC31109B2F</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

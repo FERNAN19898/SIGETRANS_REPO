@@ -1,0 +1,127 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="7FB5934E-7622-5DAA-74B8-BC515E31E87B" name="Boleto">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:29:07 UTC</createdTime>
+<generatorID>7C06A33D-478A-DBF9-754D-C014D18A02F1</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="codigo" id="F42DFDA3-9E6F-1189-5F47-2C7E50ADF189">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:29:07 UTC</createdTime>
+<commentInRDBMS><![CDATA[Estilo:
+YEAR_XXXXX
+
+Ejemplo:
+2026_00001
+2026_E2521
+]]></commentInRDBMS>
+<generatorID>7500292C-70D3-F63D-3C3E-FDB98BC480CC</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12 CHAR</dataTypeSize>
+<ownDataTypeParameters>12 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="numero_documento_pasajero" id="28A140CA-485C-AD45-C391-2F5CD2636991">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:29:07 UTC</createdTime>
+<generatorID>D1B2CBBE-734E-FFEF-6A6E-5016CB1CDF44</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="441816DE-3687-E852-2511-A5B3F9CB57EE" referredColumn="BBF09D83-BC7A-374D-49F9-B03CE318C3DC"/>
+</associations>
+</Column>
+<Column name="viaje_id" id="EF6C4184-4CCC-3111-7202-96D849596600">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:29:07 UTC</createdTime>
+<generatorID>7962D36D-0C0D-1D6E-75B6-0CC0BC95AA56</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="4CA1C7EF-71E9-DBA2-BD7C-D7B8CAC20A83" referredColumn="FAA991EB-D3CD-DEA9-5350-12DFD00A8787"/>
+</associations>
+</Column>
+<Column name="numero_asiento" id="1A89FBF1-ABEE-4D09-4892-439700CD129C">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:29:07 UTC</createdTime>
+<generatorID>FD92DC01-0290-CF51-A137-ED11B1930187</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="metodo_de_pago" id="57553C9E-205E-67B7-FB8F-4D446D2EE3EB">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:29:07 UTC</createdTime>
+<commentInRDBMS><![CDATA[TARJETA
+EFECTIVO
+YAPE
+PLIN
+TRANSFERENCIA
+]]></commentInRDBMS>
+<generatorID>565A8158-DFC1-DDB0-F354-C9FFF3CD8637</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12 CHAR</dataTypeSize>
+<ownDataTypeParameters>12 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="565D5138-0274-537D-656B-1F3A911D6391" name="Boleto_PK">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:29:07 UTC</createdTime>
+<generatorID>140C8E3E-EB06-BB98-2615-8D4E38E53A69</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F42DFDA3-9E6F-1189-5F47-2C7E50ADF189"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="938F2FC8-C51D-2D59-2D03-05CD1E1E23AA" name="Boleto_Pasajero_FK">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:29:07 UTC</createdTime>
+<generatorID>0835E3A4-4EA0-2A91-D91E-DD771409B4DC</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="28A140CA-485C-AD45-C391-2F5CD2636991"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="DDA26A20-346B-B8E5-1CB5-F2A19DFC6700" name="Boleto_Viaje_FK">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:29:07 UTC</createdTime>
+<generatorID>A98D0367-3C0B-3314-1EFB-7F030FA05F13</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="EF6C4184-4CCC-3111-7202-96D849596600"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

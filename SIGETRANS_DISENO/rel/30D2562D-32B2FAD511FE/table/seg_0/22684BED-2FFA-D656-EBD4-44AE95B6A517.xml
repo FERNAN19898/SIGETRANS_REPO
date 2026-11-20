@@ -1,0 +1,97 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="22684BED-2FFA-D656-EBD4-44AE95B6A517" name="Terminal">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:52:58 UTC</createdTime>
+<generatorID>A5499F3A-5748-3CCB-71B4-431156FB0DD3</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id" id="996B3191-C4FC-4C71-1B69-C2F3E8ADEC98">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:52:58 UTC</createdTime>
+<generatorID>FA01CD36-31FB-B059-2D50-E52738BD0D2B</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre" id="C4722004-3075-0E1E-528A-E2D413DD6847">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:52:58 UTC</createdTime>
+<generatorID>A8CECF24-49FD-2888-7270-AEC15FC2327C</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="direccion" id="F3595915-4D85-24EC-5EF5-70127B686554">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:52:58 UTC</createdTime>
+<generatorID>EF0C11BE-7AE2-22B9-29E3-3470B5883066</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ciudad" id="1339A776-7B64-8E29-26DD-EC428B554ED5">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:52:58 UTC</createdTime>
+<generatorID>9E8377D5-F29D-471E-232A-3E83EF71D5CC</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="departamento" id="4B4F83F2-9156-E501-179D-54B9A67E6A31">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:52:58 UTC</createdTime>
+<generatorID>4B1AB619-3D81-A5E3-0491-CF915A23CE4E</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="horario" id="EDF307F6-3A30-0C57-56DE-A34646D10723">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:52:58 UTC</createdTime>
+<generatorID>F0DCA92E-BDEC-096A-4E4D-4A4BA57FD084</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="3E101402-4911-CA27-1C37-5B8278BA828A" name="Terminal_PK">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:52:58 UTC</createdTime>
+<generatorID>4637225E-63BB-C92C-CF66-CFA6E3230F04</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="996B3191-C4FC-4C71-1B69-C2F3E8ADEC98"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

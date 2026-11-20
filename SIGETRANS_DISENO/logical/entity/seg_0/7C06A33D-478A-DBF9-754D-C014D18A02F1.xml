@@ -1,0 +1,114 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="7C06A33D-478A-DBF9-754D-C014D18A02F1" name="Boleto">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 18:46:49 UTC</createdTime>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<engineerTo>
+<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="codigo" id="7500292C-70D3-F63D-3C3E-FDB98BC480CC">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 18:47:00 UTC</createdTime>
+<commentInRDBMS><![CDATA[Estilo:
+YEAR_XXXXX
+
+Ejemplo:
+2026_00001
+2026_E2521
+]]></commentInRDBMS>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<engineerTo>
+<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12 CHAR</dataTypeSize>
+<ownDataTypeParameters>12 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="numero_documento_pasajero" id="D1B2CBBE-734E-FFEF-6A6E-5016CB1CDF44">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:09:51 UTC</createdTime>
+<generatorID>0835E3A4-4EA0-2A91-D91E-DD771409B4DC</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<engineerTo>
+<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
+</engineerTo>
+<referedAttribute>C024215B-F01B-BB53-0138-B17C172ACBEE</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id" id="7962D36D-0C0D-1D6E-75B6-0CC0BC95AA56">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:11:45 UTC</createdTime>
+<generatorID>A98D0367-3C0B-3314-1EFB-7F030FA05F13</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<engineerTo>
+<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
+</engineerTo>
+<referedAttribute>55D5D07B-8B93-5B4C-292A-460B5305EB58</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="numero_asiento" id="FD92DC01-0290-CF51-A137-ED11B1930187">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 18:48:34 UTC</createdTime>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<engineerTo>
+<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="metodo_de_pago" id="565A8158-DFC1-DDB0-F354-C9FFF3CD8637">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:09:14 UTC</createdTime>
+<commentInRDBMS><![CDATA[TARJETA
+EFECTIVO
+YAPE
+PLIN
+TRANSFERENCIA
+]]></commentInRDBMS>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<engineerTo>
+<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12 CHAR</dataTypeSize>
+<ownDataTypeParameters>12 CHAR,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="140C8E3E-EB06-BB98-2615-8D4E38E53A69" name="Boleto PK">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 18:48:39 UTC</createdTime>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>7500292C-70D3-F63D-3C3E-FDB98BC480CC</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

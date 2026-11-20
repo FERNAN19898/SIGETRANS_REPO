@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relacion Terminal Ruta" directorySegmentName="seg_0" id="90EBB891-2393-85B9-9D1B-1CBEABCFF9FC">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:47:21 UTC</createdTime>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<engineerTo>
+<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
+</engineerTo>
+<sourcePk>4637225E-63BB-C92C-CF66-CFA6E3230F04</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>terminal_origen</nameOnSource>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>A5499F3A-5748-3CCB-71B4-431156FB0DD3</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>8F658E4C-06DB-7600-4096-0D9C98CCD4E9</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

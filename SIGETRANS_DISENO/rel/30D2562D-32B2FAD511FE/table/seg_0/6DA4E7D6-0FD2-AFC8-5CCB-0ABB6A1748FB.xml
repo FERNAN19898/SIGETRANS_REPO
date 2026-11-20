@@ -1,0 +1,114 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="6DA4E7D6-0FD2-AFC8-5CCB-0ABB6A1748FB" name="Viaje">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:29:07 UTC</createdTime>
+<generatorID>70967763-CF00-6DCF-D48C-2F02FB89B888</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id" id="FAA991EB-D3CD-DEA9-5350-12DFD00A8787">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:29:07 UTC</createdTime>
+<generatorID>55D5D07B-8B93-5B4C-292A-460B5305EB58</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="placa_bus" id="E9B1D549-1A94-B819-8471-EA02A6814E42">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:29:07 UTC</createdTime>
+<generatorID>F7959944-7240-6E66-41CE-F7220C5C79F1</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="18E6A56A-BB4F-8278-5374-88C534663B2A" referredColumn="B957566D-ECFF-3EDB-D9D6-44FB85499C2E"/>
+</associations>
+</Column>
+<Column name="ruta_id" id="A3649BCA-6E47-CBB6-3B32-E18B3CC437BB">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:52:58 UTC</createdTime>
+<generatorID>4DD0B147-2181-D126-C4D1-BAB8C9B1AD32</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="72BF047C-A43F-0898-B35B-111A4C55A8D4" referredColumn="6A27A860-DEE1-9595-49AA-7052EB8AB212"/>
+</associations>
+</Column>
+<Column name="fecha_salida" id="1DA8B9F3-5018-0D64-0886-ED8E52E0C8C6">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:29:07 UTC</createdTime>
+<generatorID>0EB49427-CB4F-1DBB-94D2-E8B57E547057</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="codigo" id="D15A7641-2945-B25F-590A-FD15169153A9">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:29:07 UTC</createdTime>
+<generatorID>DEF36141-564E-6B47-D294-CC6AD338F9EF</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12 CHAR</dataTypeSize>
+<ownDataTypeParameters>12 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="478777ED-B379-CEB9-7F78-A4E41E2DAE7B" name="Viaje_PK">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:29:07 UTC</createdTime>
+<generatorID>B5A368B6-A563-EA55-56A8-ED0246F41A1F</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="FAA991EB-D3CD-DEA9-5350-12DFD00A8787"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="0EB0C900-BE86-C9F8-D04C-BE68F05C4EFB" name="Viaje_Bus_FK">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:29:07 UTC</createdTime>
+<generatorID>F82AA5DC-C2C7-FEC5-4F22-FEF0A6B3FD5A</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E9B1D549-1A94-B819-8471-EA02A6814E42"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="4B4D1420-90E8-3B80-9FEF-81F4C4AF4655" name="Viaje_Ruta_FK">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:52:58 UTC</createdTime>
+<generatorID>39BBDC6F-1967-058D-47A2-0E728F5A761F</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A3649BCA-6E47-CBB6-3B32-E18B3CC437BB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

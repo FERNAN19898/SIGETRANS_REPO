@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="441816DE-3687-E852-2511-A5B3F9CB57EE" containerWithKeyObject="7FB5934E-7622-5DAA-74B8-BC515E31E87B" localFKIndex="938F2FC8-C51D-2D59-2D03-05CD1E1E23AA" name="Boleto_Pasajero_FK">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:29:07 UTC</createdTime>
+<generatorID>0835E3A4-4EA0-2A91-D91E-DD771409B4DC</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<referredTableLongName>Pasajero</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>FEB79900-8B05-A888-270C-EEA18343D0F3</referredTableID>
+<keyObject>4C4F52F5-1327-D0EB-C0D2-5CE68F817D2C</keyObject>
+<referredKeyID>4C4F52F5-1327-D0EB-C0D2-5CE68F817D2C</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>numero_documento</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

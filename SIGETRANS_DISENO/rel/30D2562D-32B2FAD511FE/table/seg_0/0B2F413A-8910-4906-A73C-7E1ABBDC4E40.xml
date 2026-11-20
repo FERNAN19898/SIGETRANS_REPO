@@ -1,0 +1,80 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="0B2F413A-8910-4906-A73C-7E1ABBDC4E40" name="Viaje_Chofer">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:29:07 UTC</createdTime>
+<generatorID>B0AFE40A-7FBA-6EF9-CCA2-F951F1954A62</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="viaje_id" id="C4668DC2-F391-E273-706D-A8ED6ABBD151">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:29:07 UTC</createdTime>
+<generatorID>ECA025B0-7B24-129C-8EFE-0A66AE41CCEB</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="CB229B0B-8022-9414-86E8-3947057E3181" referredColumn="FAA991EB-D3CD-DEA9-5350-12DFD00A8787"/>
+</associations>
+</Column>
+<Column name="numero_documento_chofer" id="CA5D408F-42BB-912B-DF16-8B8B59069560">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:29:07 UTC</createdTime>
+<generatorID>A1C04387-ED37-B91B-AB29-0BC83E337CEE</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="06274C0B-B6A8-DBC6-4A88-FC4B4390914F" referredColumn="D30A03A3-F878-42B4-23D9-DE83EA2A72D1"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="3FA90E98-166A-6B5F-56FD-298F28711158" name="Viaje_Chofer_PK">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:29:07 UTC</createdTime>
+<generatorID>59CC4DD0-9FE8-379E-066D-0612DD1A9C7C</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="CA5D408F-42BB-912B-DF16-8B8B59069560"/>
+<colUsage columnID="C4668DC2-F391-E273-706D-A8ED6ABBD151"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="C6FC0965-6955-23F6-FFD6-F7EB6827C755" name="Viaje_Chofer_Chofer_FK">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:29:07 UTC</createdTime>
+<generatorID>93D1BFC1-B038-99C9-2B9B-109304865B2C</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="CA5D408F-42BB-912B-DF16-8B8B59069560"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="1182C6AE-964C-C491-7E58-CF530BF27CCE" name="Viaje_Chofer_Viaje_FK">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:29:07 UTC</createdTime>
+<generatorID>119A4CE4-94B7-8FAD-77C7-DC7653018934</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C4668DC2-F391-E273-706D-A8ED6ABBD151"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relacion TipoDocumento Pasajero" directorySegmentName="seg_0" id="E0D51C47-32E3-DF6B-16EE-7E1F48E85B1C">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 16:23:18 UTC</createdTime>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<engineerTo>
+<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
+</engineerTo>
+<sourcePk>CCE9DBDA-9086-A12C-8983-15908B46D932</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>id</nameOnSource>
+<nameOnTarget>tipo_documento_id</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>3023F02C-5BE5-4CFD-2400-3EBE335560CA</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>93E19FC1-A67B-F79D-4E65-F9F9CE017F00</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

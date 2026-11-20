@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<ProcessModel class="oracle.dbtools.crest.model.design.process.ProcessModel" name="Process Model" id="392BC9B9-CC76-2BBD-6618-02910D6E6A7C">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 16:02:24 UTC</createdTime>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</ProcessModel>

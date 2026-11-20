@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="AC8A956D-9FF4-D5F7-9108-C61DAC945D10" containerWithKeyObject="85CE6279-C3BE-621A-274C-FB42B7DA28AD" localFKIndex="FE27DD85-0C40-526E-54B9-865290AAEAC2" name="Chofer_TipoDocumento_FK">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:29:07 UTC</createdTime>
+<generatorID>016C5F34-166B-EBDE-F257-93F15BD1210D</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<referredTableLongName>TipoDocumento</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>8C462E80-A33C-EBDF-9C85-E80A3EDBE0C9</referredTableID>
+<keyObject>ACD65277-DB7F-6C52-123F-402EF465C1DA</keyObject>
+<referredKeyID>ACD65277-DB7F-6C52-123F-402EF465C1DA</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

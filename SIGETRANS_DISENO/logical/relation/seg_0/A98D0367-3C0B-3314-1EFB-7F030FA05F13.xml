@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relacion Viaje Boleto" directorySegmentName="seg_0" id="A98D0367-3C0B-3314-1EFB-7F030FA05F13">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:11:45 UTC</createdTime>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<engineerTo>
+<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
+</engineerTo>
+<sourcePk>B5A368B6-A563-EA55-56A8-ED0246F41A1F</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>70967763-CF00-6DCF-D48C-2F02FB89B888</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>7C06A33D-478A-DBF9-754D-C014D18A02F1</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

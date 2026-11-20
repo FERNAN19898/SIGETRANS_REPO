@@ -1,0 +1,103 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="70967763-CF00-6DCF-D48C-2F02FB89B888" name="Viaje">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 18:50:26 UTC</createdTime>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<engineerTo>
+<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id" id="55D5D07B-8B93-5B4C-292A-460B5305EB58">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 18:58:46 UTC</createdTime>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<engineerTo>
+<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="placa_bus" id="F7959944-7240-6E66-41CE-F7220C5C79F1">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:03:09 UTC</createdTime>
+<generatorID>F82AA5DC-C2C7-FEC5-4F22-FEF0A6B3FD5A</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<engineerTo>
+<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
+</engineerTo>
+<referedAttribute>338C485D-11ED-3367-D61E-9CA3619740B1</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha_salida" id="0EB49427-CB4F-1DBB-94D2-E8B57E547057">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 18:59:04 UTC</createdTime>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<engineerTo>
+<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="codigo" id="DEF36141-564E-6B47-D294-CC6AD338F9EF">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:05:27 UTC</createdTime>
+<generatorID>DC288CDF-0A45-3CD9-F06D-DBECC4A573B9</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<engineerTo>
+<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
+</engineerTo>
+<referedAttribute>E08BD8FF-32BE-EEB9-FF0F-BD18A79DDB04</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12 CHAR</dataTypeSize>
+<ownDataTypeParameters>12 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ruta_id" id="4DD0B147-2181-D126-C4D1-BAB8C9B1AD32">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 19:51:00 UTC</createdTime>
+<generatorID>39BBDC6F-1967-058D-47A2-0E728F5A761F</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<engineerTo>
+<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<referedAttribute>C94BDE46-DEDB-3122-87C4-25EFFD011AB5</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="B5A368B6-A563-EA55-56A8-ED0246F41A1F" name="Viaje PK">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-19 18:58:55 UTC</createdTime>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>55D5D07B-8B93-5B4C-292A-460B5305EB58</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
