@@ -1,19 +1,19 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
-<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relacion Viaje Viaje_Chofer" directorySegmentName="seg_0" id="119A4CE4-94B7-8FAD-77C7-DC7653018934">
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relacion Cliente Comprobante" directorySegmentName="seg_0" id="4617FB96-959E-E90F-7F79-4FA0E8E431AF">
 <createdBy>Fer</createdBy>
-<createdTime>2026-11-19 19:27:05 UTC</createdTime>
+<createdTime>2026-11-20 15:30:44 UTC</createdTime>
 <ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
 <engineerTo>
 <item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
 </engineerTo>
-<sourcePk>B5A368B6-A563-EA55-56A8-ED0246F41A1F</sourcePk>
+<sourcePk>8971CFFC-5000-78FC-7E86-7A34D4D5D341</sourcePk>
 <identifying>false</identifying>
 <optionalSource>false</optionalSource>
 <optionalTarget>false</optionalTarget>
 <sourceCardinality>1</sourceCardinality>
-<sourceEntity>70967763-CF00-6DCF-D48C-2F02FB89B888</sourceEntity>
+<sourceEntity>85F28A0A-5087-304C-07C5-22F7A6FE0E43</sourceEntity>
 <targetCardinalityString>*</targetCardinalityString>
-<targetEntity>B0AFE40A-7FBA-6EF9-CCA2-F951F1954A62</targetEntity>
+<targetEntity>E7D12CD5-C543-3451-B88D-45B9C5A52AE1</targetEntity>
 <transferable>true</transferable>
 <deleteRule>NO ACTION</deleteRule>
 </Relation>

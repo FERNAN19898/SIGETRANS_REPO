@@ -1,0 +1,142 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="85F28A0A-5087-304C-07C5-22F7A6FE0E43" name="Cliente">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-20 15:03:42 UTC</createdTime>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<engineerTo>
+<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="numero_documento" id="72A1DEC8-CB67-398C-C0CD-D6B9C8311985">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-20 15:03:51 UTC</createdTime>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<engineerTo>
+<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tipo_documento_id" id="8DBF6BA8-763C-86F8-DB94-49BB29556AA4">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-20 15:10:30 UTC</createdTime>
+<generatorID>0F0A33D8-0B0A-0CC0-DFAB-FFE1B0B98E84</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<engineerTo>
+<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
+</engineerTo>
+<referedAttribute>6E65415E-1066-367F-8025-4CDDD1BB642D</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre_razon_social" id="7DB684AE-51E0-F215-C628-90371E888055">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-20 15:04:05 UTC</createdTime>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<engineerTo>
+<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>250 CHAR</dataTypeSize>
+<ownDataTypeParameters>250 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre_comercial" id="F7B33B85-B51F-82F0-87BD-75AE94E43263">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-20 15:05:45 UTC</createdTime>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<engineerTo>
+<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>250 CHAR</dataTypeSize>
+<ownDataTypeParameters>250 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="direccion" id="5408945A-67F5-CF95-3855-9EC0A0EB4528">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-20 15:06:11 UTC</createdTime>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<engineerTo>
+<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>250 CHAR</dataTypeSize>
+<ownDataTypeParameters>250 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="correo" id="164A5E4E-37F3-855A-FA80-852AD8BADB9F">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-20 15:06:33 UTC</createdTime>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<engineerTo>
+<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>120 CHAR</dataTypeSize>
+<ownDataTypeParameters>120 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="telefono" id="613E7BC5-DB91-B950-6A4C-39FBD7CD4586">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-20 15:07:08 UTC</createdTime>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<engineerTo>
+<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha_registro" id="1A0B7AF8-59C4-B13B-CCF8-7B7BE1712497">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-20 15:11:36 UTC</createdTime>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<engineerTo>
+<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="8971CFFC-5000-78FC-7E86-7A34D4D5D341" name="Cliente PK">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-20 15:04:04 UTC</createdTime>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<engineerTo>
+<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>72A1DEC8-CB67-398C-C0CD-D6B9C8311985</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

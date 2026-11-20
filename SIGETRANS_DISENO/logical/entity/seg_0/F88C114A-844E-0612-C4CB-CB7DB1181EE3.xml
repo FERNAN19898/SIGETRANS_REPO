@@ -94,6 +94,34 @@
 <dataTypeSize>100 CHAR</dataTypeSize>
 <ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
 </Attribute>
+<Attribute name="id_comprobante" id="9BA83089-6082-8F81-06EB-73B59BDE2A03">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-20 15:47:55 UTC</createdTime>
+<generatorID>481B2A81-8A09-2E4E-6D83-6D6E3780157F</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<engineerTo>
+<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
+</engineerTo>
+<referedAttribute>9F4BAD3D-9C5D-589F-67D6-838BB29F47A5</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="precio_envio" id="AB6B2876-002F-3E11-E1B0-9C8188ACD29F">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-20 15:48:54 UTC</createdTime>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<engineerTo>
+<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT026</logicalDatatype>
+<dataTypePrecision>8</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,8,2</ownDataTypeParameters>
+</Attribute>
 <Attribute name="estado" id="2D94A2D7-06EF-8C5C-8C57-AC5C7C161D97">
 <createdBy>Fer</createdBy>
 <createdTime>2026-11-19 18:53:08 UTC</createdTime>

@@ -1,5 +1,5 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
-<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="14FCD7B9-0643-D484-566D-C54271682C12" name="Chofer">
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="14FCD7B9-0643-D484-566D-C54271682C12" name="Personal">
 <createdBy>Fer</createdBy>
 <createdTime>2026-11-19 19:15:48 UTC</createdTime>
 <ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
@@ -25,8 +25,8 @@
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
-<dataTypeSize>12</dataTypeSize>
-<ownDataTypeParameters>12,,</ownDataTypeParameters>
+<dataTypeSize>12 CHAR</dataTypeSize>
+<ownDataTypeParameters>12 CHAR,,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="tipo_documento_id" id="2CB31344-306C-82D8-7C61-C261A52EDA94">
 <createdBy>Fer</createdBy>
@@ -55,6 +55,34 @@
 <dataTypeSize>100 CHAR</dataTypeSize>
 <ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
 </Attribute>
+<Attribute name="telefono" id="7A17B6D7-993D-0CDE-1094-6AF1B2BFF74D">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-20 15:17:30 UTC</createdTime>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<engineerTo>
+<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12 CHAR</dataTypeSize>
+<ownDataTypeParameters>12 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="correo" id="C28502D8-2E11-8A83-2A42-02EF571931AF">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-20 15:17:46 UTC</createdTime>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<engineerTo>
+<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>150 CHAR</dataTypeSize>
+<ownDataTypeParameters>150 CHAR,,</ownDataTypeParameters>
+</Attribute>
 <Attribute name="numero_licencia" id="B3931C5A-DF3C-2787-2E44-B8EA6C062DC7">
 <createdBy>Fer</createdBy>
 <createdTime>2026-11-19 19:16:53 UTC</createdTime>
@@ -62,11 +90,12 @@
 <engineerTo>
 <item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
 </engineerTo>
+<nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
-<dataTypeSize>12</dataTypeSize>
-<ownDataTypeParameters>12,,</ownDataTypeParameters>
+<dataTypeSize>12 CHAR</dataTypeSize>
+<ownDataTypeParameters>12 CHAR,,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="fecha_vencimiento_licencia" id="84BD1B02-7AA1-D41C-6DA0-9562B11DE8FF">
 <createdBy>Fer</createdBy>
@@ -75,22 +104,24 @@
 <engineerTo>
 <item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
 </engineerTo>
+<nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT007</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="papeletas_pendientes" id="C8C3C921-BD0C-5167-45BC-D50F9CB28A9E">
+<Attribute name="estado" id="1DE08902-C928-512D-ADD6-228075AC7018">
 <createdBy>Fer</createdBy>
-<createdTime>2026-11-19 19:17:24 UTC</createdTime>
+<createdTime>2026-11-20 15:17:09 UTC</createdTime>
 <ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
 <engineerTo>
 <item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
 </engineerTo>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT011</logicalDatatype>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12 CHAR</dataTypeSize>
+<ownDataTypeParameters>12 CHAR,,</ownDataTypeParameters>
 </Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">

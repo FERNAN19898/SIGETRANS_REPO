@@ -27,7 +27,7 @@
 <logicalDatatype>LOGDT011</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="adsasd" id="AFE4451E-15FE-C546-3A5A-DABE7E633B5C">
+<Attribute name="codigo" id="AFE4451E-15FE-C546-3A5A-DABE7E633B5C">
 <createdBy>Fer</createdBy>
 <createdTime>2026-11-19 16:22:10 UTC</createdTime>
 <ownerDesignName>SIGETRANS_DISENO</ownerDesignName>

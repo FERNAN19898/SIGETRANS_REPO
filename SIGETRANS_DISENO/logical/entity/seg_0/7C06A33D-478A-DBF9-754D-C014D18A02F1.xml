@@ -50,7 +50,7 @@ Ejemplo:
 <dataTypeSize>20 CHAR</dataTypeSize>
 <ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="id" id="7962D36D-0C0D-1D6E-75B6-0CC0BC95AA56">
+<Attribute name="viaje_id" id="7962D36D-0C0D-1D6E-75B6-0CC0BC95AA56">
 <createdBy>Fer</createdBy>
 <createdTime>2026-11-19 19:11:45 UTC</createdTime>
 <generatorID>A98D0367-3C0B-3314-1EFB-7F030FA05F13</generatorID>
@@ -76,24 +76,33 @@ Ejemplo:
 <logicalDatatype>LOGDT011</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="metodo_de_pago" id="565A8158-DFC1-DDB0-F354-C9FFF3CD8637">
+<Attribute name="precio" id="AEF7A7B6-7D7D-D746-0EA4-8D6D86805A3E">
 <createdBy>Fer</createdBy>
-<createdTime>2026-11-19 19:09:14 UTC</createdTime>
-<commentInRDBMS><![CDATA[TARJETA
-EFECTIVO
-YAPE
-PLIN
-TRANSFERENCIA
-]]></commentInRDBMS>
+<createdTime>2026-11-20 15:46:51 UTC</createdTime>
 <ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
 <engineerTo>
 <item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
 </engineerTo>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
-<dataTypeSize>12 CHAR</dataTypeSize>
-<ownDataTypeParameters>12 CHAR,,</ownDataTypeParameters>
+<logicalDatatype>LOGDT026</logicalDatatype>
+<dataTypePrecision>8</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,8,2</ownDataTypeParameters>
+</Attribute>
+<Attribute name="comprobante_id" id="47A2BD8D-E53E-2313-8A77-4973368B289F">
+<createdBy>Fer</createdBy>
+<createdTime>2026-11-20 15:32:14 UTC</createdTime>
+<generatorID>BF3F8F4C-4324-57F3-ADAB-FA8B30037453</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<engineerTo>
+<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
+</engineerTo>
+<referedAttribute>9F4BAD3D-9C5D-589F-67D6-838BB29F47A5</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
