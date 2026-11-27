@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="E6775772-06ED-D851-832A-ABDA19E5BE17" containerWithKeyObject="9247E336-4D3E-CA15-78A5-CA83E865282D" localFKIndex="C89714C3-CFBC-EFD5-DA70-F17375BD38C6" name="ASIENTO_Bus_FK">
+<createdBy>VICTUS</createdBy>
+<createdTime>2026-11-27 03:06:25 UTC</createdTime>
+<generatorID>934DD4D2-4C41-96B4-B7CA-BCDE25E4B1BD</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<referredTableLongName>Bus</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>0CC00837-C75E-23C3-6EC7-0AD004B9260C</referredTableID>
+<keyObject>FC4D985C-6B58-D262-A28C-BEBEAA89363D</keyObject>
+<referredKeyID>FC4D985C-6B58-D262-A28C-BEBEAA89363D</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>placa</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

@@ -27,7 +27,7 @@ Ejemplo:
 <ownDataTypeParameters>12 CHAR,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="numero_documento_pasajero" id="28A140CA-485C-AD45-C391-2F5CD2636991">
+<Column name="Pasajero_numero_documento" id="28A140CA-485C-AD45-C391-2F5CD2636991">
 <createdBy>Fer</createdBy>
 <createdTime>2026-11-19 19:29:07 UTC</createdTime>
 <generatorID>D1B2CBBE-734E-FFEF-6A6E-5016CB1CDF44</generatorID>
@@ -36,14 +36,14 @@ Ejemplo:
 <use>1</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
 <dataTypeSize>20 CHAR</dataTypeSize>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
 <previousColumn>false</previousColumn>
 <autoIncrementCycle>false</autoIncrementCycle>
 <associations>
 <colAssociation fkAssociation="441816DE-3687-E852-2511-A5B3F9CB57EE" referredColumn="BBF09D83-BC7A-374D-49F9-B03CE318C3DC"/>
 </associations>
 </Column>
-<Column name="viaje_id" id="EF6C4184-4CCC-3111-7202-96D849596600">
+<Column name="Viaje_id" id="EF6C4184-4CCC-3111-7202-96D849596600">
 <createdBy>Fer</createdBy>
 <createdTime>2026-11-19 19:29:07 UTC</createdTime>
 <generatorID>7962D36D-0C0D-1D6E-75B6-0CC0BC95AA56</generatorID>
@@ -87,6 +87,60 @@ TRANSFERENCIA
 <ownDataTypeParameters>12 CHAR,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
+<Column name="precio" id="04FCB53F-D3B0-FBEC-454B-2EC873A813EE">
+<createdBy>VICTUS</createdBy>
+<createdTime>2026-11-27 03:06:25 UTC</createdTime>
+<generatorID>AEF7A7B6-7D7D-D746-0EA4-8D6D86805A3E</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT026</logicalDatatype>
+<dataTypePrecision>8</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,8,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Comprobante_id" id="66D397B3-B690-2421-2223-7CDDD31747BA">
+<createdBy>VICTUS</createdBy>
+<createdTime>2026-11-27 03:06:25 UTC</createdTime>
+<generatorID>47A2BD8D-E53E-2313-8A77-4973368B289F</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="9F3D2716-6DBA-7CDF-034C-9C08ABD1D747" referredColumn="A72FB14B-14B5-707E-A9B0-0A80172E4B64"/>
+</associations>
+</Column>
+<Column name="id_viaje_asiento" id="6CD35C99-6537-5BD8-4D03-D4678158ACF4">
+<createdBy>VICTUS</createdBy>
+<createdTime>2026-11-27 03:06:25 UTC</createdTime>
+<generatorID>EB93BAC2-1828-5F2B-54AD-C0357636B015</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Viaje_Asiento_id_viaje_asiento" id="707C7EF3-18D1-AEC1-9F42-6EE96289FB9C">
+<createdBy>VICTUS</createdBy>
+<createdTime>2026-11-27 03:06:25 UTC</createdTime>
+<generatorID>C40A5422-5265-2A93-73EF-04AE986BB044</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="A76F4683-9D52-71C8-B92F-C1C33FDE6F9C" referredColumn="B54B8C38-CEBB-26F9-614D-DB7B7CDCB821"/>
+</associations>
+</Column>
 </columns>
 <indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
 <ind_PK_UK id="565D5138-0274-537D-656B-1F3A911D6391" name="Boleto_PK">
@@ -99,6 +153,17 @@ TRANSFERENCIA
 <isSurrogateKey>false</isSurrogateKey>
 <indexColumnUsage>
 <colUsage columnID="F42DFDA3-9E6F-1189-5F47-2C7E50ADF189"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="6456E3BB-4EAB-ED19-C94B-D7539A8622F3" name="Boleto__IDX">
+<createdBy>VICTUS</createdBy>
+<createdTime>2026-11-27 03:06:25 UTC</createdTime>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>97603338-FE6D-97C8-9B11-88AD34F58412</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="707C7EF3-18D1-AEC1-9F42-6EE96289FB9C"/>
 </indexColumnUsage>
 </ind_PK_UK>
 <ind_PK_UK id="938F2FC8-C51D-2D59-2D03-05CD1E1E23AA" name="Boleto_Pasajero_FK">
@@ -121,6 +186,28 @@ TRANSFERENCIA
 <isSurrogateKey>false</isSurrogateKey>
 <indexColumnUsage>
 <colUsage columnID="EF6C4184-4CCC-3111-7202-96D849596600"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="5210F6CE-C1D5-5A74-70F9-85EF225CE7AD" name="Boleto_Viaje_Asiento_FK">
+<createdBy>VICTUS</createdBy>
+<createdTime>2026-11-27 03:06:25 UTC</createdTime>
+<generatorID>97603338-FE6D-97C8-9B11-88AD34F58412</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="707C7EF3-18D1-AEC1-9F42-6EE96289FB9C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="82A4933E-0152-DA18-EC48-C5F6E891B947" name="Boleto_Comprobante_FK">
+<createdBy>VICTUS</createdBy>
+<createdTime>2026-11-27 03:06:25 UTC</createdTime>
+<generatorID>BF3F8F4C-4324-57F3-ADAB-FA8B30037453</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="66D397B3-B690-2421-2223-7CDDD31747BA"/>
 </indexColumnUsage>
 </ind_PK_UK>
 </indexes>

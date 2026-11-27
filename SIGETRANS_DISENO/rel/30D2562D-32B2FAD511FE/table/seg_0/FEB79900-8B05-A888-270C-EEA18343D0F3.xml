@@ -20,7 +20,7 @@
 <ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="tipo_documento_id" id="A93A7B4A-1F71-1A8A-F56F-B8B3C73213FC">
+<Column name="TipoDocumento_id" id="A93A7B4A-1F71-1A8A-F56F-B8B3C73213FC">
 <createdBy>Fer</createdBy>
 <createdTime>2026-11-19 19:29:07 UTC</createdTime>
 <generatorID>EB08A12F-4465-42F0-408B-980144571874</generatorID>

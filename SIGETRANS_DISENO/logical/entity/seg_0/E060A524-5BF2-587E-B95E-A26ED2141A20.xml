@@ -1,0 +1,125 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="E060A524-5BF2-587E-B95E-A26ED2141A20" name="ASIENTO">
+<createdBy>VICTUS</createdBy>
+<createdTime>2026-11-27 02:53:43 UTC</createdTime>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<engineerTo>
+<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_asiento" id="D748B19D-7380-5A0A-DC18-125F843700BB">
+<createdBy>VICTUS</createdBy>
+<createdTime>2026-11-27 02:53:55 UTC</createdTime>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<engineerTo>
+<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="placa" id="7FD0112B-9D9A-C70E-4B37-F727746AD87B">
+<createdBy>VICTUS</createdBy>
+<createdTime>2026-11-27 02:54:26 UTC</createdTime>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<engineerTo>
+<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="numero_asiento" id="80E87F5F-4A5B-7F87-9FE2-B05E9D48D496">
+<createdBy>VICTUS</createdBy>
+<createdTime>2026-11-27 02:54:56 UTC</createdTime>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<engineerTo>
+<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tipo_asiento" id="DFFE8B5B-3C97-F353-9136-B70876EAF475">
+<createdBy>VICTUS</createdBy>
+<createdTime>2026-11-27 02:57:03 UTC</createdTime>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<engineerTo>
+<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="piso" id="89C61D3A-5C0B-55D9-7B84-E75262BA1BFB">
+<createdBy>VICTUS</createdBy>
+<createdTime>2026-11-27 02:58:31 UTC</createdTime>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<engineerTo>
+<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ubicacion" id="B38718FA-DC25-484E-9245-043249AB44DE">
+<createdBy>VICTUS</createdBy>
+<createdTime>2026-11-27 02:58:35 UTC</createdTime>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<engineerTo>
+<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="placa1" id="C4CF76D8-0D9E-B792-BF61-72CBF3E5A905">
+<createdBy>VICTUS</createdBy>
+<createdTime>2026-11-27 03:04:03 UTC</createdTime>
+<generatorID>934DD4D2-4C41-96B4-B7CA-BCDE25E4B1BD</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<engineerTo>
+<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
+</engineerTo>
+<referedAttribute>338C485D-11ED-3367-D61E-9CA3619740B1</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="1DD89C35-6CF6-348D-FCE0-2DECBE272C06" name="ASIENTO PK">
+<createdBy>VICTUS</createdBy>
+<createdTime>2026-11-27 02:54:23 UTC</createdTime>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<engineerTo>
+<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>D748B19D-7380-5A0A-DC18-125F843700BB</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

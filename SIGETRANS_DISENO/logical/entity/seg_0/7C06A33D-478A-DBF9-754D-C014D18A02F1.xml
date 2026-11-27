@@ -48,7 +48,7 @@ Ejemplo:
 <use>1</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
 <dataTypeSize>20 CHAR</dataTypeSize>
-<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="viaje_id" id="7962D36D-0C0D-1D6E-75B6-0CC0BC95AA56">
 <createdBy>Fer</createdBy>
@@ -59,18 +59,6 @@ Ejemplo:
 <item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
 </engineerTo>
 <referedAttribute>55D5D07B-8B93-5B4C-292A-460B5305EB58</referedAttribute>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT011</logicalDatatype>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
-</Attribute>
-<Attribute name="numero_asiento" id="FD92DC01-0290-CF51-A137-ED11B1930187">
-<createdBy>Fer</createdBy>
-<createdTime>2026-11-19 18:48:34 UTC</createdTime>
-<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
-<engineerTo>
-<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
-</engineerTo>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT011</logicalDatatype>
@@ -99,6 +87,32 @@ Ejemplo:
 <item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
 </engineerTo>
 <referedAttribute>9F4BAD3D-9C5D-589F-67D6-838BB29F47A5</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_viaje_asiento" id="EB93BAC2-1828-5F2B-54AD-C0357636B015">
+<createdBy>VICTUS</createdBy>
+<createdTime>2026-11-27 02:49:45 UTC</createdTime>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<engineerTo>
+<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_viaje_asiento1" id="C40A5422-5265-2A93-73EF-04AE986BB044">
+<createdBy>VICTUS</createdBy>
+<createdTime>2026-11-27 03:05:49 UTC</createdTime>
+<generatorID>97603338-FE6D-97C8-9B11-88AD34F58412</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<engineerTo>
+<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
+</engineerTo>
+<referedAttribute>E6085B60-E3AA-F7C6-F82B-19C965B78269</referedAttribute>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT011</logicalDatatype>

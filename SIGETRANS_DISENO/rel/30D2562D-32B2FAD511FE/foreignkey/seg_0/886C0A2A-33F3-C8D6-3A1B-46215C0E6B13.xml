@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="886C0A2A-33F3-C8D6-3A1B-46215C0E6B13" containerWithKeyObject="0B2F413A-8910-4906-A73C-7E1ABBDC4E40" localFKIndex="97567DE8-8636-12C5-2220-39905699EA00" name="Viaje_Tripulacion_Viaje_FK">
+<createdBy>VICTUS</createdBy>
+<createdTime>2026-11-27 03:06:25 UTC</createdTime>
+<generatorID>A1BBD644-7C87-0AF4-2949-A33E13976A87</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<referredTableLongName>Viaje</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>6DA4E7D6-0FD2-AFC8-5CCB-0ABB6A1748FB</referredTableID>
+<keyObject>478777ED-B379-CEB9-7F78-A4E41E2DAE7B</keyObject>
+<referredKeyID>478777ED-B379-CEB9-7F78-A4E41E2DAE7B</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

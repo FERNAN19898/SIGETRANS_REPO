@@ -1,5 +1,5 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
-<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="0B2F413A-8910-4906-A73C-7E1ABBDC4E40" name="Viaje_Chofer">
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="0B2F413A-8910-4906-A73C-7E1ABBDC4E40" name="Viaje_Tripulacion">
 <createdBy>Fer</createdBy>
 <createdTime>2026-11-19 19:29:07 UTC</createdTime>
 <generatorID>B0AFE40A-7FBA-6EF9-CCA2-F951F1954A62</generatorID>
@@ -32,12 +32,55 @@
 <use>1</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
 <dataTypeSize>12</dataTypeSize>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<ownDataTypeParameters>12,,</ownDataTypeParameters>
 <previousColumn>false</previousColumn>
 <autoIncrementCycle>false</autoIncrementCycle>
 <associations>
 <colAssociation fkAssociation="06274C0B-B6A8-DBC6-4A88-FC4B4390914F" referredColumn="D30A03A3-F878-42B4-23D9-DE83EA2A72D1"/>
 </associations>
+</Column>
+<Column name="Personal_numero_documento" id="02D138F5-5A70-9D9B-83E7-79EC54E28A6B">
+<createdBy>VICTUS</createdBy>
+<createdTime>2026-11-27 03:06:25 UTC</createdTime>
+<generatorID>48C24A9F-4B15-8C49-5F00-C178C9B0C93A</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="3195A4B5-59F1-722D-4558-79A9D5B87F92" referredColumn="D30A03A3-F878-42B4-23D9-DE83EA2A72D1"/>
+</associations>
+</Column>
+<Column name="Viaje_id" id="74BBB97D-D702-A366-90A0-66CC3E32CC9B">
+<createdBy>VICTUS</createdBy>
+<createdTime>2026-11-27 03:06:25 UTC</createdTime>
+<generatorID>B031F89D-97B5-CFBD-F384-F0FC226FB081</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="886C0A2A-33F3-C8D6-3A1B-46215C0E6B13" referredColumn="FAA991EB-D3CD-DEA9-5350-12DFD00A8787"/>
+</associations>
+</Column>
+<Column name="rol" id="4A21C721-F18C-6930-DD14-75DC87CE8EC8">
+<createdBy>VICTUS</createdBy>
+<createdTime>2026-11-27 03:06:25 UTC</createdTime>
+<generatorID>19AAC187-0DC8-D00B-217D-29EBAF691BAB</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12 CHAR</dataTypeSize>
+<ownDataTypeParameters>12 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
 </Column>
 </columns>
 <indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
@@ -74,6 +117,28 @@
 <isSurrogateKey>false</isSurrogateKey>
 <indexColumnUsage>
 <colUsage columnID="C4668DC2-F391-E273-706D-A8ED6ABBD151"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="3B9B507A-BA6E-A3E2-CB2D-54FDE91792C7" name="Viaje_Tripulacion_Personal_FK">
+<createdBy>VICTUS</createdBy>
+<createdTime>2026-11-27 03:06:25 UTC</createdTime>
+<generatorID>CE38F258-0D69-5BD0-FE2B-11502BDA2093</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="02D138F5-5A70-9D9B-83E7-79EC54E28A6B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="97567DE8-8636-12C5-2220-39905699EA00" name="Viaje_Tripulacion_Viaje_FK">
+<createdBy>VICTUS</createdBy>
+<createdTime>2026-11-27 03:06:25 UTC</createdTime>
+<generatorID>A1BBD644-7C87-0AF4-2949-A33E13976A87</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="74BBB97D-D702-A366-90A0-66CC3E32CC9B"/>
 </indexColumnUsage>
 </ind_PK_UK>
 </indexes>

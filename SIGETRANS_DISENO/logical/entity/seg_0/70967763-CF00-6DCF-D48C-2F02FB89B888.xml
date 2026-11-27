@@ -27,21 +27,6 @@
 <logicalDatatype>LOGDT011</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="placa_bus" id="F7959944-7240-6E66-41CE-F7220C5C79F1">
-<createdBy>Fer</createdBy>
-<createdTime>2026-11-19 19:03:09 UTC</createdTime>
-<generatorID>F82AA5DC-C2C7-FEC5-4F22-FEF0A6B3FD5A</generatorID>
-<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
-<engineerTo>
-<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
-</engineerTo>
-<referedAttribute>338C485D-11ED-3367-D61E-9CA3619740B1</referedAttribute>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
-<dataTypeSize>12 CHAR</dataTypeSize>
-<ownDataTypeParameters>12 CHAR,,</ownDataTypeParameters>
-</Attribute>
 <Attribute name="fecha_salida" id="0EB49427-CB4F-1DBB-94D2-E8B57E547057">
 <createdBy>Fer</createdBy>
 <createdTime>2026-11-19 18:59:04 UTC</createdTime>

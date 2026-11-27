@@ -20,7 +20,7 @@
 <ownDataTypeParameters>12 CHAR,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="viaje_id" id="C52D384F-0953-272D-7DBD-9C25B88B55A4">
+<Column name="Viaje_id" id="C52D384F-0953-272D-7DBD-9C25B88B55A4">
 <createdBy>Fer</createdBy>
 <createdTime>2026-11-19 19:29:07 UTC</createdTime>
 <generatorID>57656423-B537-8747-C5C7-A3B1B9C0AB7C</generatorID>
@@ -151,6 +151,34 @@ ETC.]]></commentInRDBMS>
 <ownDataTypeParameters>,8,2</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
+<Column name="Comprobante_id" id="CCA0B4E7-742D-BF68-7D11-61B0CD35C59E">
+<createdBy>VICTUS</createdBy>
+<createdTime>2026-11-27 03:06:25 UTC</createdTime>
+<generatorID>9BA83089-6082-8F81-06EB-73B59BDE2A03</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="FD084C13-E5F3-FDE1-63FE-353C10463221" referredColumn="A72FB14B-14B5-707E-A9B0-0A80172E4B64"/>
+</associations>
+</Column>
+<Column name="precio_envio" id="5A859242-91FC-46E5-EB3C-967C9A4DBA02">
+<createdBy>VICTUS</createdBy>
+<createdTime>2026-11-27 03:06:25 UTC</createdTime>
+<generatorID>AB6B2876-002F-3E11-E1B0-9C8188ACD29F</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT026</logicalDatatype>
+<dataTypePrecision>8</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,8,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
 </columns>
 <indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
 <ind_PK_UK id="06FA2549-7234-DDAF-FF33-8377643509C9" name="Encomienda_PK">
@@ -174,6 +202,17 @@ ETC.]]></commentInRDBMS>
 <isSurrogateKey>false</isSurrogateKey>
 <indexColumnUsage>
 <colUsage columnID="C52D384F-0953-272D-7DBD-9C25B88B55A4"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="2FAD4411-8113-1652-FE3F-185AE9671442" name="Encomienda_Comprobante_FK">
+<createdBy>VICTUS</createdBy>
+<createdTime>2026-11-27 03:06:25 UTC</createdTime>
+<generatorID>481B2A81-8A09-2E4E-6D83-6D6E3780157F</generatorID>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="CCA0B4E7-742D-BF68-7D11-61B0CD35C59E"/>
 </indexColumnUsage>
 </ind_PK_UK>
 </indexes>

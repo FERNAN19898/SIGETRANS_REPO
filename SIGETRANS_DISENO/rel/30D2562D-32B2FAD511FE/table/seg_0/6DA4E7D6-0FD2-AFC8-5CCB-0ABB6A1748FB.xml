@@ -28,14 +28,14 @@
 <use>1</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
 <dataTypeSize>12 CHAR</dataTypeSize>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<ownDataTypeParameters>12 CHAR,,</ownDataTypeParameters>
 <previousColumn>false</previousColumn>
 <autoIncrementCycle>false</autoIncrementCycle>
 <associations>
 <colAssociation fkAssociation="18E6A56A-BB4F-8278-5374-88C534663B2A" referredColumn="B957566D-ECFF-3EDB-D9D6-44FB85499C2E"/>
 </associations>
 </Column>
-<Column name="ruta_id" id="A3649BCA-6E47-CBB6-3B32-E18B3CC437BB">
+<Column name="Ruta_id" id="A3649BCA-6E47-CBB6-3B32-E18B3CC437BB">
 <createdBy>Fer</createdBy>
 <createdTime>2026-11-19 19:52:58 UTC</createdTime>
 <generatorID>4DD0B147-2181-D126-C4D1-BAB8C9B1AD32</generatorID>

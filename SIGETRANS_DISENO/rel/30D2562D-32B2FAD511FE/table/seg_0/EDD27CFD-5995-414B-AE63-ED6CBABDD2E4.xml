@@ -19,7 +19,7 @@
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="terminal_origen_id" id="2DABA275-8CBD-B98F-DEFD-263CED82ED23">
+<Column name="Terminal_id" id="2DABA275-8CBD-B98F-DEFD-263CED82ED23">
 <createdBy>Fer</createdBy>
 <createdTime>2026-11-19 19:52:58 UTC</createdTime>
 <generatorID>E7FD8B0F-FB7E-9C42-FA3E-C0E669883C57</generatorID>
@@ -34,7 +34,7 @@
 <colAssociation fkAssociation="3F548351-245D-1EC2-9B0E-6D03E65775B1" referredColumn="996B3191-C4FC-4C71-1B69-C2F3E8ADEC98"/>
 </associations>
 </Column>
-<Column name="terminal_destino_id" id="41740038-6A1A-2E0D-230E-B6D49317E40A">
+<Column name="Terminal_id1" id="41740038-6A1A-2E0D-230E-B6D49317E40A">
 <createdBy>Fer</createdBy>
 <createdTime>2026-11-19 19:52:58 UTC</createdTime>
 <generatorID>DC219478-EDA9-1067-6052-E7ECEC863E9C</generatorID>
@@ -100,7 +100,7 @@
 <colUsage columnID="2DABA275-8CBD-B98F-DEFD-263CED82ED23"/>
 </indexColumnUsage>
 </ind_PK_UK>
-<ind_PK_UK id="C21239D6-C08E-D509-00B7-FC82EDD0F7A0" name="Ruta_Terminal_FKv2">
+<ind_PK_UK id="C21239D6-C08E-D509-00B7-FC82EDD0F7A0" name="Ruta_Terminal_FKv1">
 <createdBy>Fer</createdBy>
 <createdTime>2026-11-19 19:52:58 UTC</createdTime>
 <generatorID>F3969C3B-C67F-D243-230E-F602DE5B0A4A</generatorID>

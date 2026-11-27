@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="relacion bus viaje_asiento" directorySegmentName="seg_0" id="C7470D8C-B818-93D1-51F3-5E3BE88BDBE4">
+<createdBy>VICTUS</createdBy>
+<createdTime>2026-11-27 03:05:12 UTC</createdTime>
+<ownerDesignName>SIGETRANS_DISENO</ownerDesignName>
+<engineerTo>
+<item key="30D2562D-8B03-08D5-4924-32B2FAD511FE" value="true"/>
+</engineerTo>
+<sourcePk>872454F9-DAF3-BD0F-36BA-79B4C5F12B78</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>A2E3F90C-7B2C-AFFB-A1FF-BDFC31109B2F</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>12C8889E-E80C-466D-1B02-C7A6CBD994FB</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>
